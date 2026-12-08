@@ -1,0 +1,222 @@
+[
+  {
+    "text": "¿Qué pregunta corresponde a la verificación?",
+    "options": [
+      "¿Lo estamos construyendo bien?",
+      "¿Qué color prefiere el usuario?",
+      "¿Cuántos productos se venderán?",
+      "¿Lo estamos construyendo más rápido que otros?"
+    ],
+    "correct": 0,
+    "explanation": "La verificación compara el producto y sus elementos con los requisitos y especificaciones."
+  },
+  {
+    "text": "Un cliente completa una compra y confirma que la tienda satisface su necesidad. ¿Qué se está haciendo?",
+    "options": [
+      "Una revisión estática de código",
+      "Una validación con el usuario",
+      "Una prueba exclusiva de caja blanca",
+      "Una prueba de carga con muchos usuarios"
+    ],
+    "correct": 1,
+    "explanation": "Validar comprueba que la solución sea útil y responda a la necesidad del usuario."
+  },
+  {
+    "text": "Después de corregir un defecto, ¿qué sigue antes de cerrarlo?",
+    "options": [
+      "Eliminar su reporte",
+      "Entregar sin comprobar",
+      "Volver a probar y registrar el resultado",
+      "Cambiar el alcance para ocultar la falla"
+    ],
+    "correct": 2,
+    "explanation": "Una corrección debe comprobarse mediante una re-prueba. Si falla, el defecto se reabre."
+  },
+  {
+    "text": "¿Cuál es una ventaja de planificar las pruebas?",
+    "options": [
+      "Eliminar todos los riesgos para siempre",
+      "Detectar problemas temprano y priorizar lo importante",
+      "Evitar registrar resultados",
+      "Garantizar que jamás habrá defectos"
+    ],
+    "correct": 1,
+    "explanation": "El plan organiza el trabajo, reduce olvidos y ayuda a dirigir el esfuerzo hacia los riesgos principales."
+  },
+  {
+    "text": "¿Qué elemento define qué se prueba y qué queda fuera?",
+    "options": [
+      "El alcance",
+      "La severidad",
+      "El código HTTP",
+      "La tasa de fallos"
+    ],
+    "correct": 0,
+    "explanation": "El alcance delimita las funciones y componentes incluidos y excluidos del plan."
+  },
+  {
+    "text": "Comprobar solamente la función que calcula el total del carrito es una prueba…",
+    "options": [
+      "De aceptación",
+      "De estrés",
+      "Unitaria",
+      "De compatibilidad entre navegadores"
+    ],
+    "correct": 2,
+    "explanation": "Las pruebas unitarias comprueban unidades pequeñas, como una función de cálculo."
+  },
+  {
+    "text": "Probar cupones válidos e inválidos sin mirar el código corresponde a…",
+    "options": [
+      "Caja blanca",
+      "Caja negra",
+      "Revisión de requisitos",
+      "Prueba de estrés"
+    ],
+    "correct": 1,
+    "explanation": "La caja negra evalúa entradas y salidas sin usar la estructura interna del código."
+  },
+  {
+    "text": "¿Cuál es un ejemplo de prueba estática?",
+    "options": [
+      "Revisar un requisito ambiguo sin ejecutar la aplicación",
+      "Simular 500 compras simultáneas",
+      "Comprar con una tarjeta real",
+      "Ejecutar la tienda en Safari"
+    ],
+    "correct": 0,
+    "explanation": "Las pruebas estáticas incluyen revisiones de requisitos, diseño o código sin ejecución."
+  },
+  {
+    "text": "¿Qué debe cubrir una prueba de compatibilidad web?",
+    "options": [
+      "Solo el navegador del programador",
+      "Solo el color de las imágenes",
+      "Los navegadores y tamaños de pantalla definidos en el plan",
+      "Solo el servidor de producción"
+    ],
+    "correct": 2,
+    "explanation": "La compatibilidad considera diferentes navegadores y la presentación responsiva en las pantallas previstas."
+  },
+  {
+    "text": "Aumentar progresivamente los usuarios para encontrar el límite del sistema es una prueba de…",
+    "options": [
+      "Aceptación",
+      "Estrés",
+      "Ortografía",
+      "Revisión estática"
+    ],
+    "correct": 1,
+    "explanation": "Las pruebas de estrés observan el comportamiento al llevar la demanda hacia el límite o más allá."
+  },
+  {
+    "text": "Un cliente escribe la ruta /admin. ¿Qué debería ocurrir?",
+    "options": [
+      "Acceso denegado si no tiene permisos",
+      "Acceso automático como administrador",
+      "Desactivación de todas las sesiones del sitio",
+      "Mostrar el panel y ocultar únicamente el botón de guardar"
+    ],
+    "correct": 0,
+    "explanation": "La autorización debe impedir que un usuario acceda a funciones que no le corresponden."
+  },
+  {
+    "text": "¿Qué significa una respuesta HTTP 404?",
+    "options": [
+      "La solicitud siempre fue exitosa",
+      "Ocurrió un error interno del servidor",
+      "El recurso no fue encontrado",
+      "La sesión expiró por inactividad"
+    ],
+    "correct": 2,
+    "explanation": "HTTP 404 indica recurso no encontrado; 200 indica éxito y 500 un error interno del servidor."
+  },
+  {
+    "text": "La API de pagos tarda demasiado. ¿Qué comportamiento debe probarse?",
+    "options": [
+      "Cobrar de nuevo automáticamente sin comprobar",
+      "Avisar al usuario y evitar cobros duplicados",
+      "Mantener la pantalla cargando para siempre",
+      "Cerrar el navegador sin informar qué ocurrió"
+    ],
+    "correct": 1,
+    "explanation": "La aplicación debe manejar los tiempos de espera e impedir que un reintento duplique el cobro."
+  },
+  {
+    "text": "¿Qué información hace útil un reporte de defecto?",
+    "options": [
+      "Pasos, resultado esperado, resultado real y evidencia",
+      "Únicamente el nombre de quien lo detectó",
+      "Solo la palabra «falla»",
+      "El número total de visitas a la tienda"
+    ],
+    "correct": 0,
+    "explanation": "Un reporte reproducible facilita entender, corregir y comprobar el defecto."
+  },
+  {
+    "text": "En el ejemplo de la tienda, el pago no funciona para nadie. ¿Cuál es su severidad?",
+    "options": [
+      "Menor",
+      "Crítica",
+      "Sin importancia",
+      "Menor si el sitio tiene buen diseño"
+    ],
+    "correct": 1,
+    "explanation": "El defecto crítico detiene una función esencial sin alternativa. Los niveles concretos se definen en el plan."
+  },
+  {
+    "text": "¿Para qué sirve la matriz de trazabilidad?",
+    "options": [
+      "Para decorar las diapositivas",
+      "Para reemplazar todas las pruebas",
+      "Para relacionar requisitos, casos de prueba y resultados",
+      "Para demostrar que nunca existirán defectos"
+    ],
+    "correct": 2,
+    "explanation": "La trazabilidad permite identificar cobertura y detectar requisitos sin prueba o casos sin requisito asociado."
+  },
+  {
+    "text": "Se ejecutan 40 casos y fallan 10. ¿Cuál es la tasa de fallos?",
+    "options": [
+      "25 %",
+      "40 %",
+      "10 %",
+      "75 %"
+    ],
+    "correct": 0,
+    "explanation": "Tasa de fallos = casos fallidos ÷ casos ejecutados. 10 ÷ 40 = 0,25, es decir, 25 %."
+  },
+  {
+    "text": "En la gráfica ilustrativa, Pago tiene 14 defectos y 65 % de casos ejecutados. ¿Qué conviene hacer?",
+    "options": [
+      "Suponer que no necesita más pruebas",
+      "Concentrar esfuerzo en pruebas y re-pruebas de Pago",
+      "Borrar sus casos para mejorar el porcentaje",
+      "Entregar inmediatamente porque hay datos en una gráfica"
+    ],
+    "correct": 1,
+    "explanation": "Las métricas orientan el esfuerzo. Los valores de la presentación son ejemplos ilustrativos, no resultados reales."
+  },
+  {
+    "text": "¿Cuál es un criterio de salida del plan de tienda presentado?",
+    "options": [
+      "Que exista al menos un defecto crítico",
+      "Que solo se pruebe el catálogo",
+      "Que no haya defectos críticos abiertos",
+      "Que todas las pantallas tengan el mismo color"
+    ],
+    "correct": 2,
+    "explanation": "El ejemplo exige todos los casos críticos ejecutados, ningún defecto crítico abierto y pago menor a 3 segundos. No son umbrales universales."
+  },
+  {
+    "text": "Si el entorno de pruebas se cae cerca de la entrega, ¿qué previsión resulta útil?",
+    "options": [
+      "Tener un entorno alternativo preparado",
+      "Suspender los reportes de defectos",
+      "Omitir las pruebas restantes sin avisar",
+      "Usar directamente producción sin evaluar riesgos"
+    ],
+    "correct": 0,
+    "explanation": "La planificación de riesgos incluye medidas alternativas, como otro entorno de pruebas disponible."
+  }
+]

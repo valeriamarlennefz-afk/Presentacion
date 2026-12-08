@@ -1,0 +1,22 @@
+VIVI COMPLETO: PRESENTACIÓN + JUEGO + CÓDIGO + QR
+
+ESTADO ACTUAL
+Recibes la aplicación completa, no un sitio publicado. Todavía no existe una dirección pública. El QR aparece automáticamente al crear una sala DESPUÉS de publicar el sitio.
+
+PUBLICAR SIN USAR CONSOLA
+1. Descomprime este paquete.
+2. En GitHub, crea un repositorio y sube todo el contenido de esta carpeta manteniendo templates, static y presentation. Puedes arrastrar las carpetas en Add file → Upload files.
+3. En Render, elige New → Blueprint, conecta tu repositorio y confirma. El archivo render.yaml indica cómo publicar. El proveedor puede pedir cuenta o facturación.
+4. Espera a que el servicio esté activo y abre la dirección HTTPS que Render te muestre.
+5. Abre la presentación para exponer.
+6. Vuelve al inicio, pulsa Crear sala y comparte el QR que aparece.
+7. Los demás lo escanean, ponen su apodo y esperan. Tú pulsas Empezar partida.
+
+NO ABRAS APP.PY NI LOS ARCHIVOS DE TEMPLATES COMO SI FUERAN EL JUEGO
+Son componentes del servidor. El juego se abre desde la dirección publicada.
+
+IMPORTANTE
+No cierres tu sesión del navegador mientras eres anfitrión. Las salas son temporales. Si el servidor se reinicia, pueden perderse. Consulta README.md para los límites, puntuación y privacidad. No se ha probado con 50 dispositivos reales.
+
+PARA VER LA PRESENTACIÓN AHORA MISMO, SIN PUBLICAR
+Abre Presentacion_sin_internet/Abrir_presentacion.html. Esta opción funciona al descargar y descomprimir el paquete, conserva las 20 diapositivas y no reproduce audio. Su cuestionario de práctica es independiente y no incluye salas online.
